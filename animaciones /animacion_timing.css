@@ -1,0 +1,114 @@
+/* Por defecto, si cambias el tamaño de un botón en 1 segundo, CSS cambiará ese tamaño a una velocidad constante y matemática. En el mundo real, nada se mueve así; las cosas tienen fricción, inercia, aceleran y frenan.
+
+transition-timing-function es la propiedad de CSS que define la curva de velocidad de una transición. Determina si la animación empieza lento, acelera en el medio, frena al final, o si mantiene el mismo ritmo todo el tiempo. */
+/* 
+1. ease (El valor por defecto)
+Cómo funciona: Empieza un poco lento, acelera rápido en el medio y termina bastante lento.
+
+Para qué sirve: Es excelente para la mayoría de los elementos web cotidianos (cambios de color en botones o enlaces). Se siente muy natural.
+
+2. linear (Velocidad constante)
+Cómo funciona: Mantiene exactamente la misma velocidad desde el principio hasta el final. No acelera ni frena.
+
+Para qué sirve: Es ideal para animaciones que están en bucle infinito y no deben detenerse, como un icono de carga (spinner), un fondo que se desplaza continuamente o un planeta rotando.
+
+3. ease-in (Aceleración)
+Cómo funciona: Empieza extremadamente lento y va acelerando hasta el final, donde se detiene en seco.
+
+Para qué sirve: Es perfecto para elementos que salen de la pantalla (como cerrar una ventana modal o un menú lateral que se oculta). Da el efecto de que el objeto tomó impulso y salió disparado.
+
+4. ease-out (Desaceleración)
+Cómo funciona: Empieza muy rápido y va frenando suavemente hasta detenerse por completo al final.
+
+Para qué sirve: Es el mejor para elementos que entran a la pantalla (como abrir un menú desplegable, un alert o un modal). Da la sensación de que el objeto venía a toda velocidad y "frenó" suavemente al llegar a su lugar.
+
+5. ease-in-out (Aceleración y Desaceleración)
+Cómo funciona: Empieza lento, acelera en la mitad y vuelve a frenar al final. Es un ease pero más pronunciado y simétrico.
+
+Para qué sirve: Para movimientos de ida y vuelta, transiciones de sliders/carruseles de imágenes o elementos que cambian de tamaño drásticamente de un estado a otro.
+
+6. El nivel avanzado: cubic-bezier(x1, y1, x2, y2)
+Si los valores anteriores se te quedan cortos, puedes crear una curva totalmente personalizada usando coordenadas matemáticas.
+
+Para qué sirve: Para efectos especiales como rebotes (elasticidad). Puedes hacer que un botón se pase un poco de su tamaño final y luego regrese (como un resorte).
+
+7. El nivel preciso: steps()
+Cómo funciona: En lugar de un movimiento fluido, divide la transición en "pasos" o fotogramas rígidos.
+
+Para qué sirve: Para animar sprites de videojuegos, efectos de texto de "máquina de escribir" (donde las letras aparecen una a una) o las manecillas de un reloj digital/analógico. */
+
+
+/* Por defecto, si cambias el tamaño de un botón en 1 segundo, CSS cambiará ese tamaño a una velocidad constante y matemática. En el mundo real, nada se mueve así; las cosas tienen fricción, inercia, aceleran y frenan.
+
+transition-timing-function es la propiedad de CSS que define la curva de velocidad de una transición. Determina si la animación empieza lento, acelera en el medio, frena al final, o si mantiene el mismo ritmo todo el tiempo. */
+/* 
+1. ease (El valor por defecto)
+Cómo funciona: Empieza un poco lento, acelera rápido en el medio y termina bastante lento.
+
+Para qué sirve: Es excelente para la mayoría de los elementos web cotidianos (cambios de color en botones o enlaces). Se siente muy natural.
+
+2. linear (Velocidad constante)
+Cómo funciona: Mantiene exactamente la misma velocidad desde el principio hasta el final. No acelera ni frena.
+
+Para qué sirve: Es ideal para animaciones que están en bucle infinito y no deben detenerse, como un icono de carga (spinner), un fondo que se desplaza continuamente o un planeta rotando.
+
+3. ease-in (Aceleración)
+Cómo funciona: Empieza extremadamente lento y va acelerando hasta el final, donde se detiene en seco.
+
+Para qué sirve: Es perfecto para elementos que salen de la pantalla (como cerrar una ventana modal o un menú lateral que se oculta). Da el efecto de que el objeto tomó impulso y salió disparado.
+
+4. ease-out (Desaceleración)
+Cómo funciona: Empieza muy rápido y va frenando suavemente hasta detenerse por completo al final.
+
+Para qué sirve: Es el mejor para elementos que entran a la pantalla (como abrir un menú desplegable, un alert o un modal). Da la sensación de que el objeto venía a toda velocidad y "frenó" suavemente al llegar a su lugar.
+
+5. ease-in-out (Aceleración y Desaceleración)
+Cómo funciona: Empieza lento, acelera en la mitad y vuelve a frenar al final. Es un ease pero más pronunciado y simétrico.
+
+Para qué sirve: Para movimientos de ida y vuelta, transiciones de sliders/carruseles de imágenes o elementos que cambian de tamaño drásticamente de un estado a otro.
+
+6. El nivel avanzado: cubic-bezier(x1, y1, x2, y2)
+Si los valores anteriores se te quedan cortos, puedes crear una curva totalmente personalizada usando coordenadas matemáticas.
+
+Para qué sirve: Para efectos especiales como rebotes (elasticidad). Puedes hacer que un botón se pase un poco de su tamaño final y luego regrese (como un resorte).
+
+7. El nivel preciso: steps()
+Cómo funciona: En lugar de un movimiento fluido, divide la transición en "pasos" o fotogramas rígidos.
+
+Para qué sirve: Para animar sprites de videojuegos, efectos de texto de "máquina de escribir" (donde las letras aparecen una a una) o las manecillas de un reloj digital/analógico. */
+
+  .square {
+    width: 100px;
+    height: 100px;
+    position: relative;
+    background-color: blue;
+    border-radius: 50%;
+    transition-duration: 1s;
+    /*transition-property: background, scale; transition-property podemos elegir que elemento sera animado y cual no al no agregarlo las sombras son muy caras a nivel de rendimiento animar pro ellos transition-property: all; no es muy buena idea*/
+    /* transition-property: all; */
+    transition-property: scale;
+    /* transition-timing-function: ease-in-out; */
+    transition-timing-function: ease;
+  }
+
+
+
+
+  .square:hover {
+    /* width: 150px;
+    height: 150px; */
+    background-color: red;
+    box-shadow: 0 0 15px red;
+    scale: 3;
+  /* transition-duration: .5s; ❌la transicion nunca va en el segundo estado */
+  
+  }
+
+
+  body{
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+    min-height: 50vh;
+  }

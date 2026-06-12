@@ -1,0 +1,43 @@
+ .square {
+    width: 100px;
+    height: 100px;
+    position: relative;
+    background-color: #09f;
+    border-radius: 50%;
+    transition-duration: 1s;
+    transition-property: opacity;
+    transition-timing-function: ease;
+    opacity: 0;
+  }
+
+  section{
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    align-items: center;
+  }
+
+  section:hover .square {
+    opacity: 1;
+  }
+
+
+  body{
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+    min-height: 50vh;
+  }
+
+  .square:first-child {
+    transition-delay: 0s;
+  }
+
+  .square:nth-child(2) {
+    transition-delay: 300ms;
+  }
+
+  .square:last-child {
+    transition-delay: 600ms;
+  }

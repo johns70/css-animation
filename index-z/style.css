@@ -1,0 +1,28 @@
+body{
+    padding-top: 200px;
+}
+
+div {
+    border: 1px solid;
+    opacity: 0.9;
+    width: 200px;
+    height: 200px;
+    margin-top: -100px;
+    box-shadow: 0 0 5px #000000dd;
+    position: relative;
+}
+
+div:first-child {
+    background-color: yellow;
+    z-index: 3; /*para habilitar el z-index nesesita un position */
+}
+
+div:nth-child(2) {
+    background-color: #09f;
+    z-index: 7;
+}
+
+div:last-child {
+    background-color: red;
+    z-index: 5;
+}

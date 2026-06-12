@@ -1,0 +1,31 @@
+img{
+  width: 80px;
+  animation-name: move;
+  animation-duration: 5s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite; /*cuantas veces se repetira la animation (1,2,..etc o infinete)*/
+  animation-fill-mode: backwards;
+ 
+  /*TAMBIEN SE PUEDE HACER ASI ES COMO HACER img:hover{}=== &:hover esto se conoce como CSS NESTING*/
+    &:hover {
+        opacity: .7;
+        cursor: grab;
+        filter: contrast(150%);
+        animation-play-state: paused;
+    }
+}
+
+
+
+@keyframes move {
+  from {
+    /* opacity: 0; */
+    transform: translateX(0);
+  }
+
+  to {
+    /* opacity: 100%; */
+    transform: translateX(200px);
+  }
+
+}

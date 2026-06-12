@@ -1,0 +1,33 @@
+.square {
+  width: 100px;
+  height: 100px;
+  position: relative;
+  background-color: blue;
+  border-radius: 50%;
+  transition-duration: 1s;
+  /*transition-property: background, scale; transition-property podemos elegir que elemento sera animado y cual no al no agregarlo las sombras son muy caras a nivel de rendimiento animar pro ellos transition-property: all; no es muy buena idea*/
+  /* transition-property: all; */
+  transition-property: scale;
+}
+
+
+
+
+.square:hover {
+  /* width: 150px;
+  height: 150px; */
+  background-color: red;
+  box-shadow: 0 0 15px red;
+  scale: 1.5;
+ /* transition-duration: .5s; ❌la transicion nunca va en el segundo estado */
+ 
+}
+
+
+ body{
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-items: center;
+  min-height: 50vh;
+}

@@ -1,0 +1,40 @@
+.parent {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap; /* nowrap le dice no te desbordes*/
+    /*  flex-wrap: wrap;le wrap dice si no hay espacio has un salto */ 
+    border: 4px solid #000;
+    width: 300px;
+
+    
+}
+
+.item {
+    border: 1px solid;
+    opacity: 0.9;
+    width: 50px;
+    height: 100px;
+    position: relative;
+
+    /* VALORES QUE SE ACTIVAN POR DEFECTO como los User Agent Stylesheet*/
+
+    /*TODO ESTO seria como el flex: initial valores por defecto */
+    flex-grow: 1; /* Los elementos pueden crecen*/
+    flex-shrink: 1; /*los elementos puden reducir su tamaño  aun tamaño mas pequeño que su
+        flex-basis*/
+    flex-basis: 0;/*los elementos tienen un tamaño base 
+        en automatico segun el contenido de cada uno, si le pones 0 todos tienen el mismo tamaño*/
+     flex: auto; /*flex: [flex-grow] [flex-shrink] [flex-basis]*/
+}
+
+div:first-child {
+    background-color: yellow;
+}
+
+div:nth-child(2) {
+    background-color: #09f;
+}
+
+div:last-child {
+    background-color: red;
+}
